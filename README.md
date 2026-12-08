@@ -1,29 +1,21 @@
-# City Twin (working title: none yet)
+# Nexus Smart City (City Twin)
 
-Smart city digital twin simulator. Java engine (backend) + React frontend.
+A full-stack 3D smart-city digital twin simulation and real-time infrastructure monitoring dashboard.
 
-## Windows setup (Phase 2)
-1. Install JDK 21 (Temurin): https://adoptium.net  -> check with `java -version`
-2. Install Maven: https://maven.apache.org/download.cgi (add `bin` to PATH) -> `mvn -v`
-3. Install an IDE: IntelliJ IDEA Community or VS Code + "Extension Pack for Java"
-4. Install Node.js LTS (for Phase 3): https://nodejs.org -> `node -v`
+**Live Demo:** https://spectacular-seahorse-fa6ffb.netlify.app
 
-## Run the engine (console)
-    cd backend
-    mvn compile exec:java
+## Features
+- **3D Urban Visualization:** Interactive city scene built with React and Three.js / Vite.
+- **Power & Infrastructure Monitoring:** Live power load trend charts, peak/minimum metrics, and facility status tracking.
+- **Incident & Simulation Engine:** Java-based simulation engine managing city infrastructure, traffic lights, power stations, and emergency incidents.
 
-## Run the frontend (Phase 3)
-    cd frontend
-    npm install
-    npm run dev
+## Tech Stack
+- **Frontend:** React, Vite, Tailwind CSS, Recharts, Three.js
+- **Backend:** Java, Maven (`pom.xml`)
 
-## Rule
-Nothing inside `backend/.../engine` may import Spring. The engine is plain Java.
-
-## Milestone 1 checklist
-- [ ] Infrastructure (abstract) - your design from the exercise
-- [ ] SignalState.next()
-- [ ] TrafficLight, Road
-- [ ] TrafficSystem
-- [ ] SimulationEngine runs 10 ticks
-- [ ] Accident on a road changes congestion in console output
+## Project Structure
+```text
+city-twin/
+├── src/                  # Java simulation engine, models, and API server
+├── pom.xml               # Maven configuration
+└── frontend/             # React + Vite 3D frontend
