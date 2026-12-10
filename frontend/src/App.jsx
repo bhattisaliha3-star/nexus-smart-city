@@ -3,7 +3,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { Building2, Droplets, Home, Hospital, Lightbulb, Trees, X, Zap, TrafficCone } from 'lucide-react'
 import Nexus from './Nexus.jsx'
 
-const API = 'http://localhost:8080'
+const API = 'https://nexus-smart-city-0f578.containers.snapdeploy.app'
 
 const ICONS = {
     residential: Home,
